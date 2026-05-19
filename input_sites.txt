@@ -1,0 +1,7 @@
+# Add one website per line.
+# Examples:
+# example.com
+
+https://github.com
+https://openai.com
+https://microsoft.com
